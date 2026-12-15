@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+  <url>
+    <loc>https://isbiztower.vercel.app/</loc>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+    <image:image>
+      <image:loc>https://isbiztower.vercel.app/assets/hero-building.jpg</image:loc>
+      <image:title>덕은DMC 아이에스BIZ타워 센트럴 지식산업센터 전경</image:title>
+      <image:caption>고양 덕은지구 한강변 덕은DMC 아이에스BIZ타워 센트럴 지식산업센터</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://isbiztower.vercel.app/gallery/view-1.jpg</image:loc>
+      <image:title>덕은DMC 아이에스BIZ타워 4층 옥상정원 조감도</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://isbiztower.vercel.app/gallery/view-2.jpg</image:loc>
+      <image:title>덕은DMC 아이에스BIZ타워 지식산업센터 단지 부감도</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://isbiztower.vercel.app/gallery/view-3.jpg</image:loc>
+      <image:title>덕은DMC 아이에스BIZ타워 8·9·10블록 지식산업센터 조감도</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://isbiztower.vercel.app/gallery/view-4.jpg</image:loc>
+      <image:title>덕은지구 한강변 아이에스BIZ타워 항공 조감도</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://isbiztower.vercel.app/gallery/view-5.jpg</image:loc>
+      <image:title>덕은DMC 아이에스BIZ타워 센트럴 단지 투시도</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://isbiztower.vercel.app/assets/location-aerial.jpg</image:loc>
+      <image:title>덕은DMC 아이에스BIZ타워 한강 일대 항공 입지 조감도</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://isbiztower.vercel.app/assets/benefit-building.jpg</image:loc>
+      <image:title>한강을 배경으로 한 덕은DMC 아이에스BIZ타워 지식산업센터 조감도</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://isbiztower.vercel.app/plans.html</loc>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+</urlset>

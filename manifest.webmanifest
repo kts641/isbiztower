@@ -1,0 +1,17 @@
+{
+  "name": "덕은DMC 아이에스BIZ타워 센트럴",
+  "short_name": "아이에스BIZ타워",
+  "description": "고양 덕은지구 8·9·10블록 지식산업센터 분양·도면·e-모델하우스·세제혜택 및 사전 방문상담 안내",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f5f5ee",
+  "theme_color": "#183e35",
+  "lang": "ko-KR",
+  "icons": [
+    {
+      "src": "assets/favicon.jpg",
+      "sizes": "265x265",
+      "type": "image/jpeg"
+    }
+  ]
+}
